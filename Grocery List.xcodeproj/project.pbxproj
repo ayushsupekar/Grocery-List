@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		3FEFD0872EF283F200D2D7BA /* Grocery List.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Grocery List.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3FEFD0872EF283F200D2D7BA /* Grocery List.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = "Grocery List.app"; path = "/Users/student/Desktop/Grocery List/build/Debug-iphoneos/Grocery List.app"; sourceTree = "<absolute>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -33,16 +33,7 @@
 			isa = PBXGroup;
 			children = (
 				3FEFD0892EF283F200D2D7BA /* Grocery List */,
-				3FEFD0882EF283F200D2D7BA /* Products */,
 			);
-			sourceTree = "<group>";
-		};
-		3FEFD0882EF283F200D2D7BA /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				3FEFD0872EF283F200D2D7BA /* Grocery List.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -95,7 +86,7 @@
 			mainGroup = 3FEFD07E2EF283F200D2D7BA;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 3FEFD0882EF283F200D2D7BA /* Products */;
+			productRefGroup = 3FEFD07E2EF283F200D2D7BA;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (

@@ -1,17 +1,12 @@
-//
-//  Grocery_ListApp.swift
-//  Grocery List
-//
-//  Created by Student on 12/16/25.
-//
-
 import SwiftUI
+import SwiftData
 
 @main
-struct Grocery_ListApp: App {
+struct GroceryListApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: Item.self)
     }
 }
